@@ -29,7 +29,7 @@ Installs a global config pack into `~/.config/opencode/` that gives opencode:
 ## Install
 
 ```bash
-git clone <this-repo> ~/opencode-smarts
+git clone https://github.com/jukefr/opencode-smarts.git ~/opencode-smarts
 cd ~/opencode-smarts
 chmod +x install.sh
 ./install.sh
@@ -200,3 +200,7 @@ rm -rf ~/.config/opencode/plugins/
 ```
 
 Then manually remove the `permission` and `mcp.context7` blocks from `~/.config/opencode/opencode.json`, and remove the model-recommender entry from `~/.config/opencode/tui.json`.
+
+## License
+
+GPL-3.0-or-later. See [LICENSE](./LICENSE).

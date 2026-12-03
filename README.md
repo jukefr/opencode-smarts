@@ -2,6 +2,11 @@
 
 Makes [opencode](https://opencode.ai) behave like an autonomous coding assistant — git-aware, task-complete, and optimized for complex workflows.
 
+[![opencode](https://img.shields.io/badge/opencode-Config%20Pack-181717?style=flat-square)](https://opencode.ai)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+[![License](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat-square)](https://github.com/jukefr/opencode-smarts/blob/main/LICENSE)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/cmoswipe)
+
 ## What it does
 
 Installs a global config pack into `~/.config/opencode/` that gives opencode:
